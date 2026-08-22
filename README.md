@@ -8,3 +8,6 @@
 1. EfficientNetV2B3 (CNN Models)
 2. Squeeze-and-Excitation (Attention Module)
 3. Grad-CAM++ (Explainable AI)
+
+**Associated with:** <br>
+► HUMIC (Human Centric) Engineering Research Center
